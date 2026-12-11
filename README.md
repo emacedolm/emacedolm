@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="./banner.png" width="100%">
+</p>
 Hey, I'm Esther! 🐈‍⬛
 Infrastructure | Cybersecurity | Linux
 

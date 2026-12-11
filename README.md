@@ -54,10 +54,6 @@ Currently exploring:
 Platforms:
 [TryHackMe](https://tryhackme.com/) • [Hack The Box](https://www.hackthebox.com/)
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=emacedolm&theme=tokyonight&hide_border=true" />
-</p>
-
 ---
 
 <p align="center">
